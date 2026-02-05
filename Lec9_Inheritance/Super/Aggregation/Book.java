@@ -1,0 +1,30 @@
+package Lec9_Inheritance.Super.Aggregation;
+
+public class Book {
+
+    private String BookID;
+    private String title;
+    private Author author;
+
+    public Book(String BookID, String title, Author author) {
+        this.BookID = BookID;
+        this.title = title;
+        this.author = author;
+    }
+
+    public Book() {
+    }
+
+    public String getID() {
+        return BookID;
+    }
+
+    public void setID(String ID) {
+        this.BookID = BookID;
+    }
+
+    public String getTitle() {
+
+        return title;
+    }
+}

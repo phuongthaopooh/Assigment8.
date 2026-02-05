@@ -1,0 +1,11 @@
+
+package Lec9_Inheritance.Super.Aggregation;
+
+
+public class Processor {
+    public static void main(String[] args) {
+        Author author = new Author ("101","Napoleon Hill");
+        Book book = new Book ("1"," Think And Grow Rick",author);
+        System.out.println("Book informaition:"+ book);
+    }
+}
